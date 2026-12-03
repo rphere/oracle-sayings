@@ -1,0 +1,9 @@
+.venv/
+data/raw/
+data/text/
+data/mined/
+data/batch/
+__pycache__/
+.DS_Store
+.env
+data/dropped.txt

@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Oracle, in His Own Words · Warren Buffett's Shareholder Letters</title>
+  <meta name="description" content="The most memorable passages from Warren Buffett's letters to Berkshire Hathaway shareholders, 1977–2024, on life, business, investing, mistakes and more. Each one tagged with its year.">
+  <link rel="canonical" href="https://ravalip.com/oracle-sayings/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#14110d">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Oracle, in His Own Words">
+  <meta property="og:description" content="Warren Buffett's best lines from 48 years of Berkshire Hathaway shareholder letters, tagged by year and topic.">
+  <meta property="og:url" content="https://ravalip.com/oracle-sayings/">
+  <meta property="og:image" content="https://ravalip.com/oracle-sayings/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Oracle, in His Own Words">
+  <meta name="twitter:description" content="Warren Buffett's best lines from 48 years of Berkshire Hathaway shareholder letters.">
+  <meta name="twitter:image" content="https://ravalip.com/oracle-sayings/og-card.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #14110d;
+      --ink-2: #1d1913;
+      --ink-3: #2a241b;
+      --paper: #f5eedf;
+      --paper-2: #ebe2cf;
+      --text-on-paper: #231d15;
+      --muted-on-paper: #6d6250;
+      --text: #efe7d6;
+      --muted: #a39780;
+      --gold: #d4a94f;
+      --gold-soft: rgba(212, 169, 79, .16);
+      --line: rgba(239, 231, 214, .12);
+      --card-w: min(780px, 88vw);
+      --radius: 22px;
+      --serif: "Fraunces", Georgia, "Times New Roman", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --ease: cubic-bezier(.2, .8, .2, 1);
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(1200px 600px at 15% -10%, rgba(212,169,79,.10), transparent 60%),
+        radial-gradient(900px 500px at 100% 10%, rgba(140,90,40,.10), transparent 60%),
+        var(--ink);
+      color: var(--text);
+      font: 16px/1.6 var(--sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    button { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+    /* ---------- Hero ---------- */
+    header.hero { padding: 44px 0 8px; text-align: center; }
+    .crumb { position: absolute; top: 20px; left: 24px; font-size: .85rem; color: var(--muted); }
+    .crumb a { color: var(--muted); }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: .74rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold);
+    }
+    .eyebrow::before, .eyebrow::after { content: ""; width: 28px; height: 1px; background: currentColor; opacity: .6; }
+    h1 {
+      font-family: var(--serif); font-weight: 400; font-optical-sizing: auto;
+      font-size: clamp(2.3rem, 5.4vw, 4rem); line-height: 1.04; letter-spacing: -.02em;
+      margin: 14px 0 10px;
+    }
+    h1 em { font-style: italic; color: var(--gold); font-weight: 300; }
+    .lede { max-width: 760px; margin: 0 auto; color: var(--muted); font-size: 1.04rem; }
+    .lede strong { color: var(--text); font-weight: 500; }
+
+    /* ---------- Topic pills ---------- */
+    .pills {
+      display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; max-width: 1320px;
+      margin: 24px auto 0; padding: 0 4px;
+    }
+    .pill {
+      --c: var(--gold);
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 13px; border-radius: 999px;
+      border: 1px solid var(--line); background: rgba(255,255,255,.02);
+      color: var(--muted); font-size: .88rem; cursor: pointer;
+      transition: color .2s, border-color .2s, background .2s, transform .2s var(--ease);
+      white-space: nowrap;
+    }
+    .pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); opacity: .8; }
+    .pill[data-topic="all"]::before { display: none; }
+    .pill:hover { color: var(--text); border-color: rgba(239,231,214,.28); transform: translateY(-1px); }
+    .pill[aria-pressed="true"] { color: var(--ink); background: var(--c); border-color: var(--c); }
+    .pill[aria-pressed="true"]::before { background: var(--ink); opacity: .55; }
+    .pill .n { font-size: .74rem; opacity: .65; font-variant-numeric: tabular-nums; }
+
+    /* ---------- Carousel ---------- */
+    .stage { position: relative; margin-top: 8px; }
+    .track {
+      display: flex; gap: 28px; align-items: stretch;
+      overflow-x: auto; overscroll-behavior-x: contain;
+      scroll-snap-type: x mandatory; scroll-behavior: smooth;
+      padding: 22px calc((100vw - var(--card-w)) / 2) 22px;
+      scrollbar-width: none;
+    }
+    .track::-webkit-scrollbar { display: none; }
+    .card {
+      --c: var(--gold);
+      flex: 0 0 var(--card-w);
+      display: flex; flex-direction: column;  /* every card shares the tallest card's height */
+      scroll-snap-align: center; scroll-snap-stop: always;
+      position: relative;
+      background:
+        radial-gradient(120% 80% at 0% 0%, rgba(255,255,255,.55), transparent 55%),
+        linear-gradient(180deg, var(--paper), var(--paper-2));
+      color: var(--text-on-paper);
+      border-radius: var(--radius);
+      padding: clamp(26px, 4vw, 44px) clamp(24px, 5.5vw, 60px) clamp(22px, 3vw, 30px);
+      box-shadow: 0 30px 80px -30px rgba(0,0,0,.7), 0 2px 0 rgba(255,255,255,.4) inset;
+      opacity: .32; transform: scale(.94);
+      transition: opacity .45s var(--ease), transform .45s var(--ease);
+    }
+    .card.is-active { opacity: 1; transform: none; }
+    .card::before {
+      content: "\201C";
+      position: absolute; top: -.18em; left: .12em;
+      font-family: var(--serif); font-size: clamp(9rem, 18vw, 14rem); line-height: 1;
+      color: var(--c); opacity: .16; pointer-events: none;
+    }
+    .card-top { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; position: relative; }
+    .year {
+      font-family: var(--serif); font-weight: 600; font-size: 1.05rem; letter-spacing: .04em;
+      padding: 4px 12px; border-radius: 999px;
+      background: var(--text-on-paper); color: var(--paper);
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    .tag {
+      font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600;
+      color: var(--c); filter: brightness(.78) saturate(1.1);
+    }
+    blockquote {
+      flex: 1; display: flex; flex-direction: column; justify-content: center;
+      margin: 0; position: relative;
+      font-family: var(--serif); font-weight: 400; font-optical-sizing: auto;
+      font-size: clamp(1.35rem, 2.6vw, 2.05rem); line-height: 1.32; letter-spacing: -.01em;
+      text-wrap: pretty;
+    }
+    /* Quotes trimmed of a leading "But"/"However" start lowercase in the
+       letter; capitalize on screen only, so the stored text stays exact. */
+    blockquote p { margin: 0; }
+    blockquote p::first-letter { text-transform: uppercase; }
+    .card.medium blockquote { font-size: clamp(1.25rem, 2.2vw, 1.7rem); line-height: 1.36; }
+    .card.long blockquote { font-size: clamp(1.1rem, 1.75vw, 1.38rem); line-height: 1.45; }
+    .card-foot {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(35,29,21,.12);
+    }
+    .attrib { font-size: .9rem; color: var(--muted-on-paper); }
+    .attrib b { color: var(--text-on-paper); font-weight: 600; }
+    .actions { display: flex; gap: 6px; }
+    .act {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(35,29,21,.16);
+      background: transparent; color: var(--text-on-paper); font-size: .82rem; cursor: pointer;
+      transition: background .2s, border-color .2s;
+    }
+    .act:hover { background: rgba(35,29,21,.06); border-color: rgba(35,29,21,.3); text-decoration: none; }
+    .act svg { width: 15px; height: 15px; }
+    .act[aria-expanded="true"] { background: var(--text-on-paper); color: var(--paper); }
+
+    .nav-btn {
+      position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
+      width: 52px; height: 52px; border-radius: 50%;
+      border: 1px solid var(--line); background: rgba(20,17,13,.7); backdrop-filter: blur(8px);
+      color: var(--text); cursor: pointer; display: grid; place-items: center;
+      transition: background .2s, border-color .2s, opacity .2s;
+    }
+    .nav-btn:hover { background: var(--ink-3); border-color: var(--gold); }
+    .nav-btn:disabled { opacity: 0; pointer-events: none; }
+    .nav-btn svg { width: 20px; height: 20px; }
+    .prev { left: max(12px, calc((100vw - var(--card-w)) / 2 - 76px)); }
+    .next { right: max(12px, calc((100vw - var(--card-w)) / 2 - 76px)); }
+
+    /* ---------- Context panel ---------- */
+    .context {
+      width: var(--card-w); margin: 0 auto;
+      display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s var(--ease);
+    }
+    .context.open { grid-template-rows: 1fr; }
+    .context > div { overflow: hidden; }
+    .context-inner {
+      margin-top: 4px; padding: 26px 30px; border-radius: 18px;
+      background: var(--ink-2); border: 1px solid var(--line);
+    }
+    .context-label { font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+    .context p.para { margin: 0; font-family: var(--serif); font-size: 1.08rem; line-height: 1.7; color: #d9cfbb; }
+    mark {
+      color: var(--gold); padding: .08em .1em; border-radius: 3px;
+      background: linear-gradient(transparent 8%, var(--gold) 8%, var(--gold) 92%, transparent 92%) no-repeat 0 0 / 0% 100%;
+      animation: sweep .9s .15s var(--ease) forwards;
+      -webkit-box-decoration-break: clone; box-decoration-break: clone;
+    }
+    @keyframes sweep { to { background-size: 100% 100%; color: var(--ink); } }
+    .context .why { margin: 14px 0 0; font-size: .9rem; color: var(--muted); }
+    .context .why b { color: var(--gold); font-weight: 500; }
+
+    /* ---------- Controls ---------- */
+    .controls { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 22px 0 0; }
+    .counter { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .92rem; min-width: 90px; text-align: center; }
+    .counter b { color: var(--text); font-weight: 500; }
+    .ctrl {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line);
+      background: rgba(255,255,255,.03); color: var(--text); font-size: .88rem; cursor: pointer;
+      transition: border-color .2s, background .2s;
+    }
+    .ctrl:hover { border-color: var(--gold); background: var(--gold-soft); }
+    .ctrl[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); }
+    .ctrl svg { width: 16px; height: 16px; }
+
+    /* ---------- Timeline ---------- */
+    .timeline { width: min(900px, 92vw); margin: 44px auto 0; }
+    .timeline-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+    .timeline-head h2 { margin: 0; font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .timeline-head span { font-size: .82rem; color: var(--muted); }
+    .bars { display: grid; grid-template-columns: repeat(48, 1fr); gap: 3px; align-items: end; height: 72px; }
+    .bar {
+      position: relative; height: 100%; padding: 0; border: 0; background: none; cursor: pointer;
+      display: flex; align-items: flex-end;
+    }
+    .bar span {
+      display: block; width: 100%; min-height: 3px; border-radius: 3px 3px 1px 1px;
+      background: rgba(239,231,214,.18); transition: background .2s, height .4s var(--ease);
+    }
+    .bar:hover span { background: rgba(212,169,79,.6); }
+    .bar.is-current span { background: var(--gold); }
+    .bar:disabled { cursor: default; }
+    .bar:disabled span { background: rgba(239,231,214,.06); }
+    .bar .tip {
+      position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%);
+      background: var(--paper); color: var(--ink); font-size: .74rem; font-weight: 600;
+      padding: 3px 8px; border-radius: 6px; white-space: nowrap; pointer-events: none;
+      opacity: 0; transition: opacity .15s;
+    }
+    .bar:hover .tip, .bar:focus-visible .tip { opacity: 1; }
+    .decades { display: grid; grid-template-columns: repeat(48, 1fr); margin-top: 8px; font-size: .74rem; color: var(--muted); }
+    .decades span { white-space: nowrap; }
+
+    /* ---------- Footer ---------- */
+    footer { margin: 72px auto 0; padding: 28px 24px 48px; border-top: 1px solid var(--line); text-align: center; color: var(--muted); font-size: .88rem; }
+    footer p { margin: 6px auto; max-width: 680px; }
+
+    .toast {
+      position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px);
+      background: var(--paper); color: var(--ink); padding: 10px 18px; border-radius: 999px;
+      font-size: .88rem; font-weight: 500; box-shadow: 0 10px 30px rgba(0,0,0,.4);
+      opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s var(--ease);
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    .empty { text-align: center; color: var(--muted); padding: 80px 0; }
+
+    @media (max-width: 720px) {
+      header.hero { padding-top: 56px; }
+      .pills { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: -24px; padding: 0 24px; }
+      .pills::-webkit-scrollbar { display: none; }
+      .nav-btn { display: none; }
+      .track { gap: 14px; }
+      .card-foot { flex-direction: column; align-items: flex-start; }
+      .context-inner { padding: 20px; }
+      .bars { gap: 2px; height: 56px; }
+      .decades span:nth-child(odd) { visibility: hidden; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+      .track { scroll-behavior: auto; }
+      mark { background-size: 100% 100%; color: var(--ink); }
+    }
+  </style>
+</head>
+<body>
+  <p class="crumb"><a href="https://ravalip.com/projects.html">← Projects</a></p>
+
+  <header class="hero wrap">
+    <span class="eyebrow">Berkshire Hathaway letters · 1977–2024</span>
+    <h1>The Oracle, <em>in his own words</em></h1>
+    <p class="lede" id="lede">For 48 years Warren Buffett wrote a letter to his shareholders. These are the passages worth keeping, on business, investing, life and the people he admired.</p>
+  </header>
+
+  <main>
+    <nav class="pills wrap" id="pills" aria-label="Filter by topic"></nav>
+
+    <section class="stage" aria-roledescription="carousel" aria-label="Buffett quotes">
+      <button class="nav-btn prev" id="prev" aria-label="Previous quote">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="track" id="track" tabindex="-1"></div>
+      <button class="nav-btn next" id="next" aria-label="Next quote">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </section>
+
+    <div class="context" id="context" aria-live="polite">
+      <div><div class="context-inner" id="context-inner"></div></div>
+    </div>
+
+    <div class="controls">
+      <button class="ctrl" id="shuffle" aria-pressed="false" title="Shuffle (S)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+        Shuffle
+      </button>
+      <span class="counter" id="counter" aria-live="polite"></span>
+      <button class="ctrl" id="random" title="Surprise me">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>
+        Surprise me
+      </button>
+    </div>
+
+    <section class="timeline" aria-label="Quotes by year">
+      <div class="timeline-head">
+        <h2>Across the years</h2>
+        <span id="timeline-note">Tap a year to jump to it</span>
+      </div>
+      <div class="bars" id="bars"></div>
+      <div class="decades" id="decades"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>All words © Berkshire Hathaway Inc. Read the full letters at <a href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" rel="noopener">berkshirehathaway.com</a>.</p>
+    <p>Made by <a href="https://ravalip.com/">Ravali Pochampally</a> · ← → to browse · S to shuffle · C for context</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+  (() => {
+    const FIRST_YEAR = 1977, LAST_YEAR = 2024;
+    const COLORS = {
+      life: "#d0784a", business: "#5fa37c", investing: "#5b8fc4", capital: "#9a7bd0",
+      mistakes: "#d06060", stories: "#d4a94f", charlie: "#5fb0b0", wit: "#d27aa2", america: "#7f93d6",
+    };
+    // Short names for the filter pills; cards show the full topic label.
+    const SHORT = {
+      life: "Life", business: "Business", investing: "Investing", capital: "Capital & Mgmt",
+      mistakes: "Mistakes", stories: "Stories", charlie: "Charlie", wit: "Wit", america: "America",
+    };
+    const MEDIUM_WORDS = 28, LONG_WORDS = 45;
+    const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const $ = (id) => document.getElementById(id);
+    const track = $("track"), pills = $("pills"), counter = $("counter");
+    const ctxBox = $("context"), ctxInner = $("context-inner"), bars = $("bars");
+
+    let all = [], topics = [], view = [], idx = 0;
+    let topic = "all", shuffled = false, ctxOpen = false;
+
+    const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const label = (id) => (topics.find((t) => t.id === id) || {}).label || id;
+
+    function toast(msg) {
+      const t = $("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(toast.timer);
+      toast.timer = setTimeout(() => t.classList.remove("show"), 1800);
+    }
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    /* ---------- render ---------- */
+    function renderPills() {
+      const counts = Object.fromEntries(topics.map((t) => [t.id, all.filter((q) => q.topic === t.id).length]));
+      const items = [{ id: "all", label: "All", n: all.length }, ...topics.map((t) => ({ ...t, n: counts[t.id], title: t.label }))]
+        .filter((t) => t.n > 0);
+      pills.innerHTML = items.map((t) =>
+        `<button class="pill" data-topic="${t.id}" title="${esc(t.title || "All topics")}" aria-pressed="${t.id === topic}" style="--c:${COLORS[t.id] || "var(--gold)"}">
+           ${esc(SHORT[t.id] || t.label)} <span class="n">${t.n}</span></button>`).join("");
+    }
+
+    function cardHTML(q, i) {
+      const n = q.quote.split(/\s+/).length;
+      const long = n > LONG_WORDS ? " long" : n > MEDIUM_WORDS ? " medium" : "";
+      return `<article class="card${long}" role="group" aria-roledescription="slide"
+          aria-label="${i + 1} of ${view.length}" data-i="${i}" style="--c:${COLORS[q.topic] || "var(--gold)"}">
+        <div class="card-top"><span class="year">${q.year}</span><span class="tag">${esc(label(q.topic))}</span></div>
+        <blockquote><p>${esc(q.quote)}</p></blockquote>
+        <div class="card-foot">
+          <span class="attrib"><b>Warren Buffett</b> · ${q.year} letter to shareholders</span>
+          <span class="actions">
+            <button class="act" data-act="context" aria-expanded="false" title="Read in context (C)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Context</button>
+            <button class="act" data-act="share" title="Copy link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>Share</button>
+            <a class="act" href="${esc(q.url)}" target="_blank" rel="noopener" title="Open the ${q.year} letter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>Letter</a>
+          </span>
+        </div>
+      </article>`;
+    }
+
+    function buildView(keepId) {
+      let list = topic === "all" ? all.slice() : all.filter((q) => q.topic === topic);
+      if (shuffled) list = shuffle(list);
+      view = list;
+      if (!view.length) {
+        track.innerHTML = `<p class="empty">No quotes for this topic yet.</p>`;
+        return;
+      }
+      track.innerHTML = view.map(cardHTML).join("");
+      const keep = keepId ? view.findIndex((q) => q.id === keepId) : -1;
+      go(keep >= 0 ? keep : 0, false);
+      renderBars();
+    }
+
+    function renderBars() {
+      const counts = {};
+      view.forEach((q) => { counts[q.year] = (counts[q.year] || 0) + 1; });
+      const max = Math.max(1, ...Object.values(counts));
+      let html = "", dec = "";
+      for (let y = FIRST_YEAR; y <= LAST_YEAR; y++) {
+        const n = counts[y] || 0;
+        html += `<button class="bar" data-year="${y}" ${n ? "" : "disabled"}
+            aria-label="${y}: ${n} quote${n === 1 ? "" : "s"}">
+            <span style="height:${n ? 12 + (88 * n) / max : 4}%"></span><span class="tip">${y} · ${n}</span></button>`;
+        dec += `<span>${y % 10 === 0 || y === FIRST_YEAR ? (y === FIRST_YEAR ? y : "’" + String(y).slice(2)) : ""}</span>`;
+      }
+      bars.innerHTML = html;
+      $("decades").innerHTML = dec;
+      markBar();
+    }
+
+    function markBar() {
+      const q = view[idx];
+      bars.querySelectorAll(".bar").forEach((b) => b.classList.toggle("is-current", q && +b.dataset.year === q.year));
+    }
+
+    function renderContext() {
+      const q = view[idx];
+      if (!q) return;
+      const at = q.context.indexOf(q.quote);
+      const para = at < 0 ? esc(q.context)
+        : esc(q.context.slice(0, at)) + `<mark>${esc(q.quote)}</mark>` + esc(q.context.slice(at + q.quote.length));
+      ctxInner.innerHTML = `<p class="context-label">From the ${q.year} letter</p>
+        <p class="para">${para}</p>
+        ${q.why ? `<p class="why"><b>Why it matters:</b> ${esc(q.why)}</p>` : ""}`;
+    }
+
+    function setContext(open) {
+      ctxOpen = open;
+      ctxBox.classList.toggle("open", open);
+      if (open) renderContext();
+      track.querySelectorAll('[data-act="context"]').forEach((b) => b.setAttribute("aria-expanded", String(open)));
+    }
+
+    /* ---------- navigation ---------- */
+    function go(i, smooth = true) {
+      if (!view.length) return;
+      idx = Math.max(0, Math.min(view.length - 1, i));
+      const card = track.children[idx];
+      const left = card.offsetLeft - (track.clientWidth - card.offsetWidth) / 2;
+      track.scrollTo({ left, behavior: smooth && !reduceMotion ? "smooth" : "instant" });
+      settle();
+    }
+
+    function settle() {
+      [...track.children].forEach((c, i) => c.classList.toggle("is-active", i === idx));
+      counter.innerHTML = `<b>${idx + 1}</b> / ${view.length}`;
+      $("prev").disabled = idx === 0;
+      $("next").disabled = idx === view.length - 1;
+      markBar();
+      if (ctxOpen) renderContext();
+      const q = view[idx];
+      if (q) history.replaceState(null, "", `#q=${q.id}${topic !== "all" ? `&t=${topic}` : ""}`);
+    }
+
+    let raf = 0;
+    track.addEventListener("scroll", () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const mid = track.scrollLeft + track.clientWidth / 2;
+        let best = 0, bestD = Infinity;
+        [...track.children].forEach((c, i) => {
+          const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid);
+          if (d < bestD) { bestD = d; best = i; }
+        });
+        if (best !== idx) { idx = best; settle(); }
+      });
+    }, { passive: true });
+
+    /* ---------- events ---------- */
+    $("prev").onclick = () => go(idx - 1);
+    $("next").onclick = () => go(idx + 1);
+    $("random").onclick = () => go(Math.floor(Math.random() * view.length));
+    $("shuffle").onclick = (e) => {
+      shuffled = !shuffled;
+      e.currentTarget.setAttribute("aria-pressed", String(shuffled));
+      buildView();
+      toast(shuffled ? "Shuffled" : "Back in order, 1977 → 2024");
+    };
+
+    pills.addEventListener("click", (e) => {
+      const b = e.target.closest(".pill");
+      if (!b || b.dataset.topic === topic) return;
+      topic = b.dataset.topic;
+      pills.querySelectorAll(".pill").forEach((p) => p.setAttribute("aria-pressed", String(p === b)));
+      buildView();
+    });
+
+    track.addEventListener("click", async (e) => {
+      const card = e.target.closest(".card");
+      if (!card) return;
+      const i = +card.dataset.i;
+      if (i !== idx) { go(i); return; }  // tapping a side card brings it to the center
+      const act = e.target.closest("[data-act]");
+      if (!act) return;
+      if (act.dataset.act === "context") setContext(!ctxOpen);
+      if (act.dataset.act === "share") {
+        const q = view[idx];
+        const url = `${location.origin}${location.pathname}#q=${q.id}`;
+        if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+          navigator.share({ title: `Warren Buffett, ${q.year}`, text: `“${q.quote}” Warren Buffett, ${q.year}`, url }).catch(() => {});
+        } else {
+          await navigator.clipboard.writeText(url);
+          toast("Link copied");
+        }
+      }
+    });
+
+    bars.addEventListener("click", (e) => {
+      const b = e.target.closest(".bar");
+      if (!b || b.disabled) return;
+      const y = +b.dataset.year;
+      const i = view.findIndex((q) => q.year === y);
+      if (i >= 0) go(i);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || /input|textarea/i.test(e.target.tagName)) return;
+      if (e.key === "ArrowRight") { e.preventDefault(); go(idx + 1); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); go(idx - 1); }
+      else if (e.key.toLowerCase() === "s") $("shuffle").click();
+      else if (e.key.toLowerCase() === "c") setContext(!ctxOpen);
+      else if (e.key === "Escape" && ctxOpen) setContext(false);
+    });
+
+    let resizeT;
+    addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => go(idx, false), 120); });
+
+    /* ---------- boot ---------- */
+    fetch("quotes.json")
+      .then((r) => r.json())
+      .then((data) => {
+        all = data.quotes;
+        topics = data.topics;
+        const years = new Set(all.map((q) => q.year)).size;
+        $("lede").innerHTML = `For 48 years Warren Buffett wrote a letter to his shareholders. Here are <strong>${all.length} passages</strong> from <strong>${years} letters</strong> worth keeping, on business, investing, life and the people he admired.`;
+        const params = new URLSearchParams(location.hash.slice(1));
+        const t = params.get("t");
+        if (t && topics.some((x) => x.id === t)) topic = t;
+        renderPills();
+        // No quote in the link: open on a random top-rated one, not on 1977.
+        let start = params.get("q");
+        if (!start) {
+          const best = all.filter((q) => q.score >= 5 && (topic === "all" || q.topic === topic));
+          if (best.length) start = best[Math.floor(Math.random() * best.length)].id;
+        }
+        buildView(start);
+      })
+      .catch(() => { track.innerHTML = `<p class="empty">Couldn't load the quotes. Try refreshing.</p>`; });
+  })();
+  </script>
+</body>
+</html>
