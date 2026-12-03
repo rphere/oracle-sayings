@@ -13,6 +13,7 @@ pipeline/extract.py  rebuild clean paragraphs; drop tables and Munger's own writ
 pipeline/mine.py     GPT 5.6 Luna picks up to 12 quotes per letter, plus up to 4
                      stories/Charlie lines in a second pass (Batch API)
 pipeline/verify.py   keep only word-for-word matches, dedupe, write site/quotes.json
+pipeline/pages.py    one static page per year (site/letters/<year>/) for search engines
 site/index.html      the whole front end: vanilla JS, no build step
 ```
 
@@ -36,6 +37,7 @@ echo 'OPENAI_API_KEY=sk-...' > .env          # gitignored
 .venv/bin/python -I pipeline/mine.py --pass stories --batch submit
 .venv/bin/python -I pipeline/mine.py --pass stories --batch collect
 .venv/bin/python -I pipeline/verify.py
+.venv/bin/python -I pipeline/pages.py
 
 python3 -m http.server 8765 -d site   # http://localhost:8765
 ```
